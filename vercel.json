@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "buildCommand": "npx expo export --platform web",
+  "buildCommand": "mkdir -p dist && cp -R receiptvault-mock/. dist/",
   "outputDirectory": "dist",
-  "installCommand": "npm install",
+  "installCommand": "echo 'No install needed for standalone demo'",
   "framework": null,
   "rewrites": [
     {
